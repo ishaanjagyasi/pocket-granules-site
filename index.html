@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pocket Granules — Multi-head granular effect</title>
+  <meta name="description" content="A multi-head granular effect plugin. Five independent grain heads, each with its own DSP and modulation, sharing one buffer." />
+  <link rel="stylesheet" href="style.css?v=21" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <i style="background:var(--h1)"></i>
+        <i style="background:var(--h2)"></i>
+        <i style="background:var(--h3)"></i>
+        <i style="background:var(--h4)"></i>
+        <i style="background:var(--h5)"></i>
+      </span>
+      <span class="brand-name">Pocket Granules</span>
+    </a>
+    <nav class="nav-links" aria-label="primary">
+      <a href="#overview">Overview</a>
+      <a href="#parts">Closer Look</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/molgenzo/CerberusGran/releases/tag/v0.1.0" target="_blank" rel="noopener">Free Download</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============================ HERO ============================ -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <span class="brand-mark hero-mark" aria-hidden="true">
+          <i style="background:var(--h1)"></i>
+          <i style="background:var(--h2)"></i>
+          <i style="background:var(--h3)"></i>
+          <i style="background:var(--h4)"></i>
+          <i style="background:var(--h5)"></i>
+        </span>
+        <h1 class="hero-title">Pocket<br/>Granules</h1>
+        <p class="hero-tag">Multi-head Granular EFX with per-head FX processing</p>
+        <p class="hero-desc">
+          Pocket Granules shreds any input &mdash; live or file &mdash; into clouds of
+          micro-grains across five independent heads, each with its own freeze, pitch, and
+          FX chain. Stack them to weave shimmering pads, glitched stutters, frozen drones,
+          or evolving ambient textures from a single source.
+        </p>
+        <p class="hero-desc">
+          A deep modulation rig (5 LFOs, step sequencer, envelope follower) wires to any
+          knob &mdash; grain or FX &mdash; with per-connection bipolar amount. Static
+          patches become living, breathing soundscapes that morph and respond on their own.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn primary" href="https://github.com/molgenzo/CerberusGran/releases/tag/v0.1.0" target="_blank" rel="noopener">Free Download</a>
+          <a class="btn ghost" href="#parts">See how it works</a>
+        </div>
+      </div>
+      <div class="hero-shot">
+        <img src="assets/pg-hero.png?v=2" alt="Pocket Granules — all five heads with FX chain" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ OVERVIEW ============================ -->
+  <section id="overview" class="section overview">
+    <div class="overview-head">
+      <h2>Simple controls,<br/><span class="accent-purple">complex transformation</span>,<br/>instant inspiration.</h2>
+      <div class="overview-copy">
+        <p>
+          Most granular plugins generate one cloud of statistical particles. Pocket Granules
+          gives you five fully independent grain heads &mdash; each playing back from the same
+          live buffer, but with its own position, rate, length, pitch, FX, and modulation.
+        </p>
+        <p>
+          The result is a granular texture you can voice in parts: one head holds a low pad,
+          another scatters high stutters, a third freezes a phrase. Five colours, five grains,
+          infinite sonic forms.
+        </p>
+      </div>
+    </div>
+
+    <div class="overview-cards">
+      <article class="card" style="--c:var(--h1)">
+        <div class="card-shot fit"><img src="assets/knobs.gif" alt="Per-grain knob controls in motion"/></div>
+        <h3>Per-grain control</h3>
+        <p>Position, spread, rate, length, pitch, reverse, shape parameters fully adjustable.
+           Rate and Length free-running or host-synced.</p>
+      </article>
+      <article class="card" style="--c:var(--h2)">
+        <div class="card-shot fit"><img src="assets/modulation.gif" alt="Modulation routing in motion"/></div>
+        <h3>Modulation</h3>
+        <p>Five LFOs, a 16-step sequencer, and an envelope follower. Press <em>Assign</em>,
+           click any knob, route it.</p>
+      </article>
+      <article class="card" style="--c:var(--h3)">
+        <div class="card-shot fit"><img src="assets/fxslots.png" alt="Per-head FX slots"/></div>
+        <h3>Per-head FX</h3>
+        <p>Four FX slots per head, four FX available per head: filter, delay, bitcrush, reverb.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================ PARTS OF A WHOLE ============================ -->
+  <section id="parts" class="section parts">
+    <div class="parts-head">
+      <h2>Closer Look</h2>
+      <p class="parts-intro">
+        Pocket Granules makes granular synthesis more intuitive by breaking down the plugin
+        into easy-to-use modules that interact with each other.
+      </p>
+    </div>
+
+    <div class="parts-grid">
+      <ol class="acc" id="acc">
+        <li class="acc-item is-open"
+            data-shot="assets/buffermenu.png?v=2"
+            data-marker-x="50" data-marker-y="9"
+            style="--c:var(--h1)">
+          <button class="acc-head">
+            <span class="acc-num">01</span>
+            <span class="acc-title">Buffer</span>
+          </button>
+          <div class="acc-body">
+            <p>This is where incoming audio is captured and read by the grain heads. The
+               buffer display also showcases grains by their length, their life and their
+               position in the current buffer to offer better understanding of parameter
+               settings and the audio feedback.</p>
+          </div>
+        </li>
+
+        <li class="acc-item"
+            data-shot="assets/graincontrol.png"
+            data-marker-x="4" data-marker-y="28"
+            style="--c:var(--h2)">
+          <button class="acc-head">
+            <span class="acc-num">02</span>
+            <span class="acc-title">Grain controls</span>
+          </button>
+          <div class="acc-body">
+            <p>Eight knobs per head: position, spread, rate, length, pitch, reverse, gain, and
+               grain shape. Rate runs free in milliseconds or syncs to the host with normal /
+               dotted / triplet divisions. Length can also be linked to the rate as a ratio,
+               so grain density stays locked as the rate changes.</p>
+          </div>
+        </li>
+
+        <li class="acc-item"
+            data-shot="assets/fxcontrol.png"
+            data-marker-x="50" data-marker-y="27"
+            style="--c:var(--h3)">
+          <button class="acc-head">
+            <span class="acc-num">03</span>
+            <span class="acc-title">FX chain</span>
+          </button>
+          <div class="acc-body">
+            <p>Four FX slots per head, four FX available per head: filter, delay, bitcrush, reverb.</p>
+          </div>
+        </li>
+
+        <li class="acc-item"
+            data-shot="assets/modmenu.png"
+            data-frame-aspect="2749/2875"
+            data-marker-x="37" data-marker-y="64"
+            style="--c:var(--h4)">
+          <button class="acc-head">
+            <span class="acc-num">04</span>
+            <span class="acc-title">Modulation</span>
+          </button>
+          <div class="acc-body">
+            <p>Five LFOs, a 16-step sequencer, and an envelope follower. Hit
+               <em>Assign</em>, click any knob to route a source. Opt-click an LFO
+               destination to make it bipolar. In Assign mode, right-click a modulated knob
+               to bypass or remove its connection.</p>
+          </div>
+        </li>
+
+        <li class="acc-item"
+            data-shot="assets/livefreeze.png"
+            data-marker-x="61" data-marker-y="5.5"
+            data-marker2-x="38" data-marker2-y="24"
+            style="--c:var(--h5)">
+          <button class="acc-head">
+            <span class="acc-num">05</span>
+            <span class="acc-title">Live Mode + Freeze</span>
+          </button>
+          <div class="acc-body">
+            <p>Switch the main buffer between <em>Live</em> mode &mdash; reading DAW input
+               in real time &mdash; and <em>File</em> mode, where you drag and drop a file
+               straight into the buffer. Each grain head also has its own freeze toggle to
+               lock that head's view of the buffer in place.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="parts-shot" id="parts-shot">
+        <img id="parts-img" src="assets/buffermenu.png?v=2" alt="Pocket Granules interface" />
+        <video id="parts-vid" muted loop playsinline preload="metadata" hidden></video>
+        <span id="parts-marker"   class="parts-marker" style="--c:var(--h1); top:9%; left:50%;">01</span>
+        <span id="parts-marker-2" class="parts-marker" hidden>05</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ MOTIVATION ============================ -->
+  <section class="section motivation">
+    <div class="motivation-banner" aria-hidden="true">
+      <video src="assets/movingseeds.mp4" autoplay muted loop playsinline preload="metadata"></video>
+    </div>
+    <p class="kicker">Why</p>
+    <h2>Multi-head granular,<br/>built for deeper sonic <em>exploration</em>.</h2>
+    <p class="prose">
+      Most granular tools route everything through a single audio stream, leaving no way to
+      shape grains independently. Multi-head granular synthesis isn&rsquo;t a foundational
+      concept &mdash; but giving each voice its own grain engine, FX chain, and modulation
+      opens up timbral and creative directions a single cloud can&rsquo;t reach.
+    </p>
+  </section>
+
+  <!-- ============================ DOWNLOAD ============================ -->
+  <section id="download" class="section download">
+    <h2>Download</h2>
+    <p class="prose">VST3 &middot; AU &middot; macOS Universal</p>
+    <div class="dl-ctas">
+      <a class="btn primary" href="https://github.com/molgenzo/CerberusGran/releases/tag/v0.1.0" target="_blank" rel="noopener">Download for macOS</a>
+      <a class="btn ghost" href="https://github.com/molgenzo/CerberusGran/tree/pocketgranules_ASEFinal_Codebase_27thApril26" target="_blank" rel="noopener">Source on GitHub</a>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="foot-inner">
+      <span>Pocket Granules</span>
+      <span>Built at Georgia Tech &middot; 2026</span>
+    </div>
+  </footer>
+
+</main>
+
+<script src="script.js?v=7"></script>
+</body>
+</html>
